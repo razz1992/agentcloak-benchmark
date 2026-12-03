@@ -8,34 +8,33 @@ Small, reproducible Kaggle-first benchmark for evaluating AgentCloak Pre-Router 
 - Architecture A: direct Google Gemini API.
 - Architecture B: AgentCloak Pre-Router forwarding to Google Gemini.
 - Same Gemini model and generation settings in both paths.
-- CSV results, privacy checks, latency measurements, and a Markdown summary.
+- CSV results, latency measurements, token usage, reliability, and a Markdown summary.
 
-> This initial experiment measures PII protection, restoration behavior, latency overhead, token use, and inference cost. It does **not** establish the advertised 80% saving. Cost reduction requires a separate provider/model and data-retention comparison.
-
-## Files
-
-- `notebooks/agentcloak_benchmark.ipynb`: self-contained Kaggle notebook (copy/import into Kaggle).
-- `dataset/pii_test_cases.json`: deterministic synthetic test cases and expected entities.
-- `src/benchmark.py`: reusable runner and metric helpers.
-- `requirements.txt`: Python dependencies.
-- `.env.example`: names of Kaggle Secrets; never put real keys here.
+> This experiment measures PII protection behavior and proxy overhead. It does **not** establish the advertised 80% saving; cost reduction requires a separate provider/model and data-retention comparison.
 
 ## Kaggle setup
 
-1. Create a Kaggle Python notebook and enable Internet.
-2. Add Kaggle Secrets:
+1. Deploy AgentCloak and configure its upstream `OPENAI_BASE_URL` as `https://generativelanguage.googleapis.com/v1beta/openai`. The default client route is `/to/v1/openai`.
+2. Expose AgentCloak behind HTTPS.
+3. Create a Kaggle Python notebook and enable Internet.
+4. Add Kaggle Secrets:
    - `GOOGLE_API_KEY`: your Google AI Studio key.
-   - `AGENTCLOAK_BASE_URL`: HTTPS base URL for your AgentCloak OpenAI-compatible proxy endpoint.
-3. Import or copy `notebooks/agentcloak_benchmark.ipynb` into Kaggle.
-4. Run the notebook cells from top to bottom.
+   - `AGENTCLOAK_BASE_URL`: AgentCloak public HTTPS origin only, e.g. `https://prerouter.example.com` (do not append `/to/v1/openai`).
+5. Import or copy `notebooks/agentcloak_benchmark.ipynb` into Kaggle.
+6. Run the setup and both one-request smoke tests. Verify the proxy response restores the synthetic original values.
+7. Inspect a controlled upstream request capture to prove the provider received placeholders rather than original synthetic PII. A restored answer alone is not proof of sanitization.
+8. Set `RUN_FULL_BENCHMARK = True` and run the 120-call suite after smoke tests and usage review.
 
-The notebook uses Google's OpenAI-compatible Gemini endpoint via the OpenAI Python SDK. The SDK is only a protocol client; inference is performed by Google Gemini.
+The notebook uses Google's OpenAI-compatible Gemini endpoint via the OpenAI Python SDK. The SDK is only a protocol client; inference is performed by Google Gemini. AgentCloak forwards the Google provider key unchanged.
 
-## Important integration check
+## Files
 
-Before running the full dataset, confirm the exact AgentCloak endpoint path and upstream configuration against the version-specific InCountry documentation. The proxy path and upstream authentication forwarding may depend on the installed release. Do not assume that a generic `/v1/openai` path is correct.
-
-For the AgentCloak path, use the same Google model identifier as the direct path. Verify with a controlled test that the upstream receives only synthetic placeholders, never the original test PII. A restored response by itself does not prove that the outbound request was sanitized.
+- `notebooks/agentcloak_benchmark.ipynb`: self-contained Kaggle notebook.
+- `dataset/pii_test_cases.json`: deterministic synthetic test cases and expected entities.
+- `src/benchmark.py`: reusable runner and metric helpers.
+- `AGENTCLOAK_DEPLOYMENT.md`: endpoint and upstream deployment instructions.
+- `requirements.txt`: Python dependencies.
+- `.env.example`: variable names only; never place real keys here.
 
 ## Safety and reproducibility
 
@@ -45,3 +44,7 @@ For the AgentCloak path, use the same Google model identifier as the direct path
 - Run sequentially at first to avoid rate limits and simplify latency attribution.
 - Capture failures and report them; do not silently discard failed cases.
 - Check current Gemini model availability and pricing before the run.
+
+## Local deployment status
+
+On 3 Dec 2026, the configured Windows workstation had no Docker CLI, no AgentCloak deployment files were found in the benchmark workspace, and no AgentCloak or Google API environment variables were present. The benchmark endpoint and credentials therefore remain to be supplied through the deployed HTTPS service and Kaggle Secrets.
