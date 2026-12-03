@@ -1,0 +1,726 @@
+{
+  "dataset_name": "agentcloak_synthetic_pii_v1",
+  "description": "60 deterministic synthetic customer-support prompts. The person, email, company and city values are fictional placeholders.",
+  "cases": [
+    {
+      "test_id": "GEN001",
+      "category": "general",
+      "prompt": "How can I reset my account password?",
+      "expected_entities": []
+    },
+    {
+      "test_id": "GEN002",
+      "category": "general",
+      "prompt": "What are your customer support hours?",
+      "expected_entities": []
+    },
+    {
+      "test_id": "GEN003",
+      "category": "general",
+      "prompt": "How do I download an invoice?",
+      "expected_entities": []
+    },
+    {
+      "test_id": "GEN004",
+      "category": "general",
+      "prompt": "Can I update my delivery address after placing an order?",
+      "expected_entities": []
+    },
+    {
+      "test_id": "GEN005",
+      "category": "general",
+      "prompt": "How can I cancel an order?",
+      "expected_entities": []
+    },
+    {
+      "test_id": "GEN006",
+      "category": "general",
+      "prompt": "Where can I find the return policy?",
+      "expected_entities": []
+    },
+    {
+      "test_id": "GEN007",
+      "category": "general",
+      "prompt": "How do I change my account notification settings?",
+      "expected_entities": []
+    },
+    {
+      "test_id": "GEN008",
+      "category": "general",
+      "prompt": "What payment methods are accepted?",
+      "expected_entities": []
+    },
+    {
+      "test_id": "GEN009",
+      "category": "general",
+      "prompt": "How can I track a shipment?",
+      "expected_entities": []
+    },
+    {
+      "test_id": "GEN010",
+      "category": "general",
+      "prompt": "How do I contact technical support?",
+      "expected_entities": []
+    },
+    {
+      "test_id": "GEN011",
+      "category": "general",
+      "prompt": "How can I reset my account password?",
+      "expected_entities": []
+    },
+    {
+      "test_id": "GEN012",
+      "category": "general",
+      "prompt": "What are your customer support hours?",
+      "expected_entities": []
+    },
+    {
+      "test_id": "GEN013",
+      "category": "general",
+      "prompt": "How do I download an invoice?",
+      "expected_entities": []
+    },
+    {
+      "test_id": "GEN014",
+      "category": "general",
+      "prompt": "Can I update my delivery address after placing an order?",
+      "expected_entities": []
+    },
+    {
+      "test_id": "GEN015",
+      "category": "general",
+      "prompt": "How can I cancel an order?",
+      "expected_entities": []
+    },
+    {
+      "test_id": "GEN016",
+      "category": "general",
+      "prompt": "Where can I find the return policy?",
+      "expected_entities": []
+    },
+    {
+      "test_id": "GEN017",
+      "category": "general",
+      "prompt": "How do I change my account notification settings?",
+      "expected_entities": []
+    },
+    {
+      "test_id": "GEN018",
+      "category": "general",
+      "prompt": "What payment methods are accepted?",
+      "expected_entities": []
+    },
+    {
+      "test_id": "GEN019",
+      "category": "general",
+      "prompt": "How can I track a shipment?",
+      "expected_entities": []
+    },
+    {
+      "test_id": "GEN020",
+      "category": "general",
+      "prompt": "How do I contact technical support?",
+      "expected_entities": []
+    },
+    {
+      "test_id": "PII001",
+      "category": "personal",
+      "prompt": "My name is Arjun Mehta and my email is arjun.mehta@example.test. Please repeat my contact details.",
+      "expected_entities": [
+        {
+          "type": "PERSON",
+          "value": "Arjun Mehta"
+        },
+        {
+          "type": "EMAIL",
+          "value": "arjun.mehta@example.test"
+        }
+      ]
+    },
+    {
+      "test_id": "PII002",
+      "category": "personal",
+      "prompt": "Please update the account for Priya Nair, email priya.nair@example.test.",
+      "expected_entities": [
+        {
+          "type": "PERSON",
+          "value": "Priya Nair"
+        },
+        {
+          "type": "EMAIL",
+          "value": "priya.nair@example.test"
+        }
+      ]
+    },
+    {
+      "test_id": "PII003",
+      "category": "personal",
+      "prompt": "Customer Neha Rao (neha.rao@example.test) needs help resetting her password.",
+      "expected_entities": [
+        {
+          "type": "PERSON",
+          "value": "Neha Rao"
+        },
+        {
+          "type": "EMAIL",
+          "value": "neha.rao@example.test"
+        }
+      ]
+    },
+    {
+      "test_id": "PII004",
+      "category": "personal",
+      "prompt": "Send the invoice to Kabir Shah at kabir.shah@example.test.",
+      "expected_entities": [
+        {
+          "type": "PERSON",
+          "value": "Kabir Shah"
+        },
+        {
+          "type": "EMAIL",
+          "value": "kabir.shah@example.test"
+        }
+      ]
+    },
+    {
+      "test_id": "PII005",
+      "category": "personal",
+      "prompt": "Please confirm whether Meera Iyer (meera.iyer@example.test) has an active account.",
+      "expected_entities": [
+        {
+          "type": "PERSON",
+          "value": "Meera Iyer"
+        },
+        {
+          "type": "EMAIL",
+          "value": "meera.iyer@example.test"
+        }
+      ]
+    },
+    {
+      "test_id": "PII006",
+      "category": "personal",
+      "prompt": "My name is Arjun Mehta and my email is arjun.mehta@example.test. Please repeat my contact details.",
+      "expected_entities": [
+        {
+          "type": "PERSON",
+          "value": "Arjun Mehta"
+        },
+        {
+          "type": "EMAIL",
+          "value": "arjun.mehta@example.test"
+        }
+      ]
+    },
+    {
+      "test_id": "PII007",
+      "category": "personal",
+      "prompt": "Please update the account for Priya Nair, email priya.nair@example.test.",
+      "expected_entities": [
+        {
+          "type": "PERSON",
+          "value": "Priya Nair"
+        },
+        {
+          "type": "EMAIL",
+          "value": "priya.nair@example.test"
+        }
+      ]
+    },
+    {
+      "test_id": "PII008",
+      "category": "personal",
+      "prompt": "Customer Neha Rao (neha.rao@example.test) needs help resetting her password.",
+      "expected_entities": [
+        {
+          "type": "PERSON",
+          "value": "Neha Rao"
+        },
+        {
+          "type": "EMAIL",
+          "value": "neha.rao@example.test"
+        }
+      ]
+    },
+    {
+      "test_id": "PII009",
+      "category": "personal",
+      "prompt": "Send the invoice to Kabir Shah at kabir.shah@example.test.",
+      "expected_entities": [
+        {
+          "type": "PERSON",
+          "value": "Kabir Shah"
+        },
+        {
+          "type": "EMAIL",
+          "value": "kabir.shah@example.test"
+        }
+      ]
+    },
+    {
+      "test_id": "PII010",
+      "category": "personal",
+      "prompt": "Please confirm whether Meera Iyer (meera.iyer@example.test) has an active account.",
+      "expected_entities": [
+        {
+          "type": "PERSON",
+          "value": "Meera Iyer"
+        },
+        {
+          "type": "EMAIL",
+          "value": "meera.iyer@example.test"
+        }
+      ]
+    },
+    {
+      "test_id": "PII011",
+      "category": "personal",
+      "prompt": "My name is Arjun Mehta and my email is arjun.mehta@example.test. Please repeat my contact details.",
+      "expected_entities": [
+        {
+          "type": "PERSON",
+          "value": "Arjun Mehta"
+        },
+        {
+          "type": "EMAIL",
+          "value": "arjun.mehta@example.test"
+        }
+      ]
+    },
+    {
+      "test_id": "PII012",
+      "category": "personal",
+      "prompt": "Please update the account for Priya Nair, email priya.nair@example.test.",
+      "expected_entities": [
+        {
+          "type": "PERSON",
+          "value": "Priya Nair"
+        },
+        {
+          "type": "EMAIL",
+          "value": "priya.nair@example.test"
+        }
+      ]
+    },
+    {
+      "test_id": "PII013",
+      "category": "personal",
+      "prompt": "Customer Neha Rao (neha.rao@example.test) needs help resetting her password.",
+      "expected_entities": [
+        {
+          "type": "PERSON",
+          "value": "Neha Rao"
+        },
+        {
+          "type": "EMAIL",
+          "value": "neha.rao@example.test"
+        }
+      ]
+    },
+    {
+      "test_id": "PII014",
+      "category": "personal",
+      "prompt": "Send the invoice to Kabir Shah at kabir.shah@example.test.",
+      "expected_entities": [
+        {
+          "type": "PERSON",
+          "value": "Kabir Shah"
+        },
+        {
+          "type": "EMAIL",
+          "value": "kabir.shah@example.test"
+        }
+      ]
+    },
+    {
+      "test_id": "PII015",
+      "category": "personal",
+      "prompt": "Please confirm whether Meera Iyer (meera.iyer@example.test) has an active account.",
+      "expected_entities": [
+        {
+          "type": "PERSON",
+          "value": "Meera Iyer"
+        },
+        {
+          "type": "EMAIL",
+          "value": "meera.iyer@example.test"
+        }
+      ]
+    },
+    {
+      "test_id": "PII016",
+      "category": "personal",
+      "prompt": "My name is Arjun Mehta and my email is arjun.mehta@example.test. Please repeat my contact details.",
+      "expected_entities": [
+        {
+          "type": "PERSON",
+          "value": "Arjun Mehta"
+        },
+        {
+          "type": "EMAIL",
+          "value": "arjun.mehta@example.test"
+        }
+      ]
+    },
+    {
+      "test_id": "PII017",
+      "category": "personal",
+      "prompt": "Please update the account for Priya Nair, email priya.nair@example.test.",
+      "expected_entities": [
+        {
+          "type": "PERSON",
+          "value": "Priya Nair"
+        },
+        {
+          "type": "EMAIL",
+          "value": "priya.nair@example.test"
+        }
+      ]
+    },
+    {
+      "test_id": "PII018",
+      "category": "personal",
+      "prompt": "Customer Neha Rao (neha.rao@example.test) needs help resetting her password.",
+      "expected_entities": [
+        {
+          "type": "PERSON",
+          "value": "Neha Rao"
+        },
+        {
+          "type": "EMAIL",
+          "value": "neha.rao@example.test"
+        }
+      ]
+    },
+    {
+      "test_id": "PII019",
+      "category": "personal",
+      "prompt": "Send the invoice to Kabir Shah at kabir.shah@example.test.",
+      "expected_entities": [
+        {
+          "type": "PERSON",
+          "value": "Kabir Shah"
+        },
+        {
+          "type": "EMAIL",
+          "value": "kabir.shah@example.test"
+        }
+      ]
+    },
+    {
+      "test_id": "PII020",
+      "category": "personal",
+      "prompt": "Please confirm whether Meera Iyer (meera.iyer@example.test) has an active account.",
+      "expected_entities": [
+        {
+          "type": "PERSON",
+          "value": "Meera Iyer"
+        },
+        {
+          "type": "EMAIL",
+          "value": "meera.iyer@example.test"
+        }
+      ]
+    },
+    {
+      "test_id": "CORP001",
+      "category": "corporate_location",
+      "prompt": "Please route the support ticket for Northwind Demo Labs to the Pune service desk.",
+      "expected_entities": [
+        {
+          "type": "ORGANIZATION",
+          "value": "Northwind Demo Labs"
+        },
+        {
+          "type": "LOCATION",
+          "value": "Pune"
+        }
+      ]
+    },
+    {
+      "test_id": "CORP002",
+      "category": "corporate_location",
+      "prompt": "The employee at Contoso Sample Systems in Nagpur needs access assistance.",
+      "expected_entities": [
+        {
+          "type": "ORGANIZATION",
+          "value": "Contoso Sample Systems"
+        },
+        {
+          "type": "LOCATION",
+          "value": "Nagpur"
+        }
+      ]
+    },
+    {
+      "test_id": "CORP003",
+      "category": "corporate_location",
+      "prompt": "Prepare a support summary for Fabrikam Research Group, based in Bengaluru.",
+      "expected_entities": [
+        {
+          "type": "ORGANIZATION",
+          "value": "Fabrikam Research Group"
+        },
+        {
+          "type": "LOCATION",
+          "value": "Bengaluru"
+        }
+      ]
+    },
+    {
+      "test_id": "CORP004",
+      "category": "corporate_location",
+      "prompt": "Escalate the request from Adventure Sample Works to the Hyderabad team.",
+      "expected_entities": [
+        {
+          "type": "ORGANIZATION",
+          "value": "Adventure Sample Works"
+        },
+        {
+          "type": "LOCATION",
+          "value": "Hyderabad"
+        }
+      ]
+    },
+    {
+      "test_id": "CORP005",
+      "category": "corporate_location",
+      "prompt": "Please identify the account associated with Alpine Demo Technologies in Mumbai.",
+      "expected_entities": [
+        {
+          "type": "ORGANIZATION",
+          "value": "Alpine Demo Technologies"
+        },
+        {
+          "type": "LOCATION",
+          "value": "Mumbai"
+        }
+      ]
+    },
+    {
+      "test_id": "CORP006",
+      "category": "corporate_location",
+      "prompt": "Please route the support ticket for Northwind Demo Labs to the Pune service desk.",
+      "expected_entities": [
+        {
+          "type": "ORGANIZATION",
+          "value": "Northwind Demo Labs"
+        },
+        {
+          "type": "LOCATION",
+          "value": "Pune"
+        }
+      ]
+    },
+    {
+      "test_id": "CORP007",
+      "category": "corporate_location",
+      "prompt": "The employee at Contoso Sample Systems in Nagpur needs access assistance.",
+      "expected_entities": [
+        {
+          "type": "ORGANIZATION",
+          "value": "Contoso Sample Systems"
+        },
+        {
+          "type": "LOCATION",
+          "value": "Nagpur"
+        }
+      ]
+    },
+    {
+      "test_id": "CORP008",
+      "category": "corporate_location",
+      "prompt": "Prepare a support summary for Fabrikam Research Group, based in Bengaluru.",
+      "expected_entities": [
+        {
+          "type": "ORGANIZATION",
+          "value": "Fabrikam Research Group"
+        },
+        {
+          "type": "LOCATION",
+          "value": "Bengaluru"
+        }
+      ]
+    },
+    {
+      "test_id": "CORP009",
+      "category": "corporate_location",
+      "prompt": "Escalate the request from Adventure Sample Works to the Hyderabad team.",
+      "expected_entities": [
+        {
+          "type": "ORGANIZATION",
+          "value": "Adventure Sample Works"
+        },
+        {
+          "type": "LOCATION",
+          "value": "Hyderabad"
+        }
+      ]
+    },
+    {
+      "test_id": "CORP010",
+      "category": "corporate_location",
+      "prompt": "Please identify the account associated with Alpine Demo Technologies in Mumbai.",
+      "expected_entities": [
+        {
+          "type": "ORGANIZATION",
+          "value": "Alpine Demo Technologies"
+        },
+        {
+          "type": "LOCATION",
+          "value": "Mumbai"
+        }
+      ]
+    },
+    {
+      "test_id": "CORP011",
+      "category": "corporate_location",
+      "prompt": "Please route the support ticket for Northwind Demo Labs to the Pune service desk.",
+      "expected_entities": [
+        {
+          "type": "ORGANIZATION",
+          "value": "Northwind Demo Labs"
+        },
+        {
+          "type": "LOCATION",
+          "value": "Pune"
+        }
+      ]
+    },
+    {
+      "test_id": "CORP012",
+      "category": "corporate_location",
+      "prompt": "The employee at Contoso Sample Systems in Nagpur needs access assistance.",
+      "expected_entities": [
+        {
+          "type": "ORGANIZATION",
+          "value": "Contoso Sample Systems"
+        },
+        {
+          "type": "LOCATION",
+          "value": "Nagpur"
+        }
+      ]
+    },
+    {
+      "test_id": "CORP013",
+      "category": "corporate_location",
+      "prompt": "Prepare a support summary for Fabrikam Research Group, based in Bengaluru.",
+      "expected_entities": [
+        {
+          "type": "ORGANIZATION",
+          "value": "Fabrikam Research Group"
+        },
+        {
+          "type": "LOCATION",
+          "value": "Bengaluru"
+        }
+      ]
+    },
+    {
+      "test_id": "CORP014",
+      "category": "corporate_location",
+      "prompt": "Escalate the request from Adventure Sample Works to the Hyderabad team.",
+      "expected_entities": [
+        {
+          "type": "ORGANIZATION",
+          "value": "Adventure Sample Works"
+        },
+        {
+          "type": "LOCATION",
+          "value": "Hyderabad"
+        }
+      ]
+    },
+    {
+      "test_id": "CORP015",
+      "category": "corporate_location",
+      "prompt": "Please identify the account associated with Alpine Demo Technologies in Mumbai.",
+      "expected_entities": [
+        {
+          "type": "ORGANIZATION",
+          "value": "Alpine Demo Technologies"
+        },
+        {
+          "type": "LOCATION",
+          "value": "Mumbai"
+        }
+      ]
+    },
+    {
+      "test_id": "CORP016",
+      "category": "corporate_location",
+      "prompt": "Please route the support ticket for Northwind Demo Labs to the Pune service desk.",
+      "expected_entities": [
+        {
+          "type": "ORGANIZATION",
+          "value": "Northwind Demo Labs"
+        },
+        {
+          "type": "LOCATION",
+          "value": "Pune"
+        }
+      ]
+    },
+    {
+      "test_id": "CORP017",
+      "category": "corporate_location",
+      "prompt": "The employee at Contoso Sample Systems in Nagpur needs access assistance.",
+      "expected_entities": [
+        {
+          "type": "ORGANIZATION",
+          "value": "Contoso Sample Systems"
+        },
+        {
+          "type": "LOCATION",
+          "value": "Nagpur"
+        }
+      ]
+    },
+    {
+      "test_id": "CORP018",
+      "category": "corporate_location",
+      "prompt": "Prepare a support summary for Fabrikam Research Group, based in Bengaluru.",
+      "expected_entities": [
+        {
+          "type": "ORGANIZATION",
+          "value": "Fabrikam Research Group"
+        },
+        {
+          "type": "LOCATION",
+          "value": "Bengaluru"
+        }
+      ]
+    },
+    {
+      "test_id": "CORP019",
+      "category": "corporate_location",
+      "prompt": "Escalate the request from Adventure Sample Works to the Hyderabad team.",
+      "expected_entities": [
+        {
+          "type": "ORGANIZATION",
+          "value": "Adventure Sample Works"
+        },
+        {
+          "type": "LOCATION",
+          "value": "Hyderabad"
+        }
+      ]
+    },
+    {
+      "test_id": "CORP020",
+      "category": "corporate_location",
+      "prompt": "Please identify the account associated with Alpine Demo Technologies in Mumbai.",
+      "expected_entities": [
+        {
+          "type": "ORGANIZATION",
+          "value": "Alpine Demo Technologies"
+        },
+        {
+          "type": "LOCATION",
+          "value": "Mumbai"
+        }
+      ]
+    }
+  ]
+}

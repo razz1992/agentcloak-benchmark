@@ -1,0 +1,22 @@
+# Credentials and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated results (retain .gitkeep)
+results/*
+!results/.gitkeep
+reports/*
+!reports/.gitkeep
+
+# Kaggle / Jupyter transient files
+.ipynb_checkpoints/
